@@ -15,6 +15,13 @@ class config
       $user = getenv('DB_USER') ?: 'root';
       $pass = getenv('DB_PASS') ?: '';
 
+      // Debug: Log environment variables
+      error_log("DB_TYPE: " . $dbType);
+      error_log("DB_HOST: " . $host);
+      error_log("DB_PORT: " . $port);
+      error_log("DB_NAME: " . $dbname);
+      error_log("DB_USER: " . $user);
+
       try {
         if ($dbType === 'pgsql') {
           // PostgreSQL connection (for Render)
@@ -40,7 +47,7 @@ class config
           );
         }
       } catch (Exception $e) {
-        die('Database Error: ' . $e->getMessage());
+        die('Database Error: ' . $e->getMessage() . ' (DB_TYPE: ' . $dbType . ', HOST: ' . $host . ')');
       }
     }
     return self::$pdo;
