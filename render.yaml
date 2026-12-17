@@ -6,13 +6,30 @@ services:
     buildCommand: echo "No build step required"
     startCommand: php -S 0.0.0.0:10000 -t .
     envVars:
+      - key: DB_TYPE
+        value: pgsql
       - key: DB_HOST
-        sync: false
+        fromDatabase:
+          name: nextgen-db
+          property: host
       - key: DB_PORT
-        sync: false
+        fromDatabase:
+          name: nextgen-db
+          property: port
       - key: DB_NAME
-        sync: false
+        fromDatabase:
+          name: nextgen-db
+          property: database
       - key: DB_USER
-        sync: false
+        fromDatabase:
+          name: nextgen-db
+          property: user
       - key: DB_PASS
-        sync: false
+        fromDatabase:
+          name: nextgen-db
+          property: password
+
+databases:
+  - name: nextgen-db
+    databaseName: nextgen_db
+    user: nextgen_user
