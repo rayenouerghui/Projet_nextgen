@@ -9,12 +9,12 @@ services:
       - key: DB_TYPE
         value: pgsql
       - key: DB_HOST
-        value: db.dlawxavbtjykeglulvps.supabase.co
+        value: dpg-d5njo3umcj7s73cnhppg-a
       - key: DB_PORT
         value: 5432
       - key: DB_NAME
-        value: postgres
+        value: next_gendb
       - key: DB_USER
-        value: postgres
+        value: next_gendb_user
       - key: DB_PASS
-        sync: false
+        value: ORB5W0VxjCWnWP8dQL08pv18qkmRneDi
