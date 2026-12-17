@@ -1,7 +1,5 @@
 <?php
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
+session_start();
 
 require_once '../../controller/jeuController.php';
 $controller = new JeuController();
@@ -664,7 +662,7 @@ usort($filteredJeux, function($a, $b) use ($sortBy, $sortOrder) {
 
     <div style="display:flex; gap:1rem; align-items:center;">
       <?php if (isset($_SESSION['user']) && $_SESSION['user']['role'] === 'admin'): ?>
-        <a style="position:absolute;right:270px;" href="../backoffice/admin_users.php">
+        <a style="position:absolute;right:270px;" href="../backoffice/accueil.php">
           <i class="bi bi-person-gear"></i> Administration
         </a>
       <?php endif; ?>

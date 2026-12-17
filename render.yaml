@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: nextgen-gaming
+    env: php
+    plan: free
+    buildCommand: echo "No build step required"
+    startCommand: php -S 0.0.0.0:10000 -t .
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false

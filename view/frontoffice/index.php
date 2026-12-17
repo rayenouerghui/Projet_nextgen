@@ -249,7 +249,7 @@ $totalUsers  = count($userController->getAllUsers());
       <div style="display:flex; gap:1rem; align-items:center;">
 
         <?php if (isset($_SESSION['user']) && $_SESSION['user']['role'] === 'admin'): ?>
-          <a style="position:absolute;right:270px;color:black; !important" href="../backoffice/admin_users.php" >
+          <a style="position:absolute;right:270px;color:black; !important" href="../backoffice/accueil.php" >
             <i class="bi bi-person-gear"></i> Administration
           </a>
         <?php endif; ?>

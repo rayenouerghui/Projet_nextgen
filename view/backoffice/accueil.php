@@ -50,7 +50,7 @@ $totalLivraisons = count($livController->getAllLivraisons());
     <nav class="flex-1 px-4 py-6 space-y-2">
       <?php $current = basename($_SERVER['PHP_SELF']); ?>
 
-      <a href="Accueil.php" class="flex items-center space-x-3 px-4 py-3 rounded-lg transition <?= $current==='Accueil.php' ? 'bg-teal-50 text-teal-600 font-medium' : 'hover:bg-teal-50 text-gray-700 hover:text-teal-600' ?>">
+      <a href="accueil.php" class="flex items-center space-x-3 px-4 py-3 rounded-lg transition <?= $current==='accueil.php' ? 'bg-teal-50 text-teal-600 font-medium' : 'hover:bg-teal-50 text-gray-700 hover:text-teal-600' ?>">
         <i class="fas fa-tachometer-alt text-xl"></i>
         <span :class="{ 'hidden': !sidebarOpen }">Accueil</span>
       </a>
